@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mes vidéos</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2f5bea">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mes vidéos">
 <style>
 :root{--bg:#e8edf2;--card:#fff;--ink:#17212b;--mute:#5d6b78;--line:#cfd8e0;--accent:#2f5bea;--accent-ink:#fff;--danger:#c0392b}
 @media (prefers-color-scheme:dark){:root{--bg:#121820;--card:#1b242e;--ink:#e8eef4;--mute:#93a1ae;--line:#2c3844;--accent:#7b9bff;--accent-ink:#0b1220;--danger:#ff7b6b}}
@@ -166,6 +171,7 @@ $("impfile").onchange=e=>{
   });
 };
 render();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
 </html>
